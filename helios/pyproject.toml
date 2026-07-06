@@ -1,0 +1,21 @@
+[project]
+name = "helios-agents"
+version = "0.1.0"
+description = "Helios: a Hermes-inspired lightweight agent framework — tool loop, persistent memory, session search, and a skill learning loop."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Jake Brulato" }]
+dependencies = [
+    "httpx>=0.24",
+]
+
+[project.scripts]
+helios = "helios.cli:main"
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["helios*"]

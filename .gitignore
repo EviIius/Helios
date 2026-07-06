@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Env / secrets
+.env
+*.local.env
+hermes/config/.env
+
+# Helios runtime state (memory, session logs)
+helios/workspace/
+*.sqlite3
+*.db
+
+# Vendored Hermes source (cloned by hermes/setup scripts)
+vendor/
+
+# Node
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
